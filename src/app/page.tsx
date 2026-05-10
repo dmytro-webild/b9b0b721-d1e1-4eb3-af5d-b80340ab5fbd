@@ -57,7 +57,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/businesswoman-getting-taxi-cab_23-2149236693.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/businesswoman-getting-taxi-cab_23-2149236693.jpg?_wi=1"
       imageAlt="Travel Point Luxury Service"
     />
   </div>
@@ -69,7 +69,7 @@ export default function LandingPage() {
       title="Your Trusted Travel Partner"
       description="Travel Point offers seamless travel experiences across Agra, Mathura, and Delhi. From airport pickups to luxury outstation tours."
       subdescription="With over a decade of service, we ensure safety, punctuality, and comfort for every journey."
-      imageSrc="http://img.b2bpic.net/free-photo/online-shopping-concept_23-2151896821.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/online-shopping-concept_23-2151896821.jpg?_wi=1"
       mediaAnimation="slide-up"
       icon={Car}
       imageAlt="Professional travel planning team"
@@ -91,7 +91,7 @@ export default function LandingPage() {
             "Reliable",
             "24/7",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/businesswoman-black-mask-sitting-inside-car_1157-34246.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/businesswoman-black-mask-sitting-inside-car_1157-34246.jpg?_wi=1",
         },
         {
           id: "2",
@@ -102,7 +102,7 @@ export default function LandingPage() {
             "Comfort",
             "Expert Guides",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/forest-road-trip-driver-adjusts-mirror-interior-car-view_169016-68056.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/forest-road-trip-driver-adjusts-mirror-interior-car-view_169016-68056.jpg?_wi=1",
         },
         {
           id: "3",
@@ -113,7 +113,7 @@ export default function LandingPage() {
             "Adventure",
             "Customizable",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/man-giving-order-curbside-pickup_23-2149106417.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/man-giving-order-curbside-pickup_23-2149106417.jpg?_wi=1",
         },
       ]}
       title="Our Premium Services"
@@ -243,7 +243,7 @@ export default function LandingPage() {
           quote: "Excellent experience with the car rental team. Very professional.",
           tag: "5 Star",
           avatarSrc: "http://img.b2bpic.net/free-photo/portrait-man-black-suit_23-2148401442.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/businesswoman-getting-taxi-cab_23-2149236693.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/businesswoman-getting-taxi-cab_23-2149236693.jpg?_wi=2",
           imageAlt: "smiling business person portrait",
         },
         {
@@ -254,7 +254,7 @@ export default function LandingPage() {
           quote: "Always on time, very polite drivers.",
           tag: "5 Star",
           avatarSrc: "http://img.b2bpic.net/free-photo/young-family-three-taking-selfie-together-before-traveling_23-2149205302.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/online-shopping-concept_23-2151896821.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/online-shopping-concept_23-2151896821.jpg?_wi=2",
           imageAlt: "smiling business person portrait",
         },
         {
@@ -265,7 +265,7 @@ export default function LandingPage() {
           quote: "Highly recommended service for Agra sightseeing.",
           tag: "5 Star",
           avatarSrc: "http://img.b2bpic.net/free-photo/medium-shot-couple-traveling_23-2148999112.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/forest-road-trip-driver-adjusts-mirror-interior-car-view_169016-68056.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/forest-road-trip-driver-adjusts-mirror-interior-car-view_169016-68056.jpg?_wi=2",
           imageAlt: "smiling business person portrait",
         },
         {
@@ -276,7 +276,7 @@ export default function LandingPage() {
           quote: "Special car decoration was amazing for our anniversary.",
           tag: "5 Star",
           avatarSrc: "http://img.b2bpic.net/free-photo/excited-boss-congratulating-woman-with-promotion_1262-5006.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/businesswoman-black-mask-sitting-inside-car_1157-34246.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/businesswoman-black-mask-sitting-inside-car_1157-34246.jpg?_wi=2",
           imageAlt: "smiling business person portrait",
         },
         {
@@ -287,7 +287,7 @@ export default function LandingPage() {
           quote: "Driver was very knowledgeable about the routes.",
           tag: "5 Star",
           avatarSrc: "http://img.b2bpic.net/free-photo/happy-female-colleagues-embracing-with-eyes-closed-while-having-coffee-break-cafe_637285-8148.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/man-giving-order-curbside-pickup_23-2149106417.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/man-giving-order-curbside-pickup_23-2149106417.jpg?_wi=2",
           imageAlt: "smiling business person portrait",
         },
       ]}
